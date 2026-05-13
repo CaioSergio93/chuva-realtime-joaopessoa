@@ -1,0 +1,11 @@
+streamlit
+pandas
+folium
+streamlit-folium
+requests
+plotly
+streamlit-autorefresh
+openmeteo-requests
+requests-cache
+retry-requests
+python-dotenv
